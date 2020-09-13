@@ -16,5 +16,4 @@ The attendees of this first class are
 > Soumya 
 > Aditya 
 
-
- Write our Notes and **Links and ** Documentation here. 
+Write our Notes and **Links and** Documentation here. 
