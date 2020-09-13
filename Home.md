@@ -1,6 +1,6 @@
-Welcome to the FirstClassPyMen wiki!
-
-
+# Welcome to the FirstClassPyMen wiki!
+## Welcome to the FirstClassPyMen wiki!
+### Welcome to the FirstClassPyMen wiki!
 The attendees of this first class are 
 
 * Dhrvua 
