@@ -17,3 +17,14 @@
 > Aditya 
 
 Write our Notes and **Links and** Documentation here. 
+
+------ 
+20 sept 2020 
+      Github account added collaborator. 
+        
+                 
+
+
+To do 
+   Add github profile ids for Soumya and Aditya as well. 
+   
